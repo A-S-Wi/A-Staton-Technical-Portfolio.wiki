@@ -2,8 +2,10 @@
 When you try to open a new Scrivener file, you'll see a popup window that will offer various options for templates that you can use to get a head start on the type of project you want to create.
 # Getting Started
 The getting started option allows you to view various use tutorials to help you get started in using the Scrivener interface with the following tutorial options.
-![Screenshot of Scrivener "Getting Started" tutorial options](https://github.com/A-S-Wi/A-Staton-Technical-Portfolio/blob/main/blankscriptwriting.png)
 ## Interactive Tutorial
+The Interactive Tutorial will create a new file that you will be directed to edit in certain ways according to te tutorial which will then be saved on the hard drive. A pop-up window will appear explaining these things, and it will also let you know that you can reset the tutorial by deleting the copy off of your hard drive and re-selecting the "Interactive Tutorial" option when opening  new file to restart the tutorial. You can only have one tutorial file, so it's important not to write anything you'd like to keep in the document, this is just for practice.
+When the file opens, you'll be presented with an introductory text.
+ 
 ## Scrivener User Manual
 ## Video Tutorials
 Clicking on video tutorials will send you to Scrivener's Youtube channel where you can find visually engaging tutorials where things are explain visually.
