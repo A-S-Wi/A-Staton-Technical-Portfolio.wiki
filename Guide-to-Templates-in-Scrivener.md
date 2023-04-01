@@ -36,14 +36,26 @@ When you open a file using the Research Proposal template,
 ### Undergraduate Humanities Essay
 When you open a file using the Undergraduate Humanities Essay template,
 ## Scriptwriting
+IN the Scriptwriting templates section, you'll find various options for different kinds of scriptwriting for television, plays,
 ### BBC Radio Scene Style
+When you open a file using the BBC Radio Scene Style template,
 ### BBC Taped Drama
+When you open a file using the BBC Taped Drama template,
 ### Comic Script
+When you open a file using the Comic Script template,
 ### Documentary Script
+When you open a file using the Documentary Script template,
 ### Screenplay
+When you open a file using the Screenplay template,
 ### Stage Play (UK)
+When you open a file using the Stage Play (UK) template,
 ### Stage Play (US)
+When you open a file using the Stage Play (US) template,
 ## Miscellaneous
+In the Miscellaneous templates section you'll find additional templates that don't fit any specific topic
 ### Persuasive Lecture
+When you open a file using the Persuasive Lecture template,
 ### Poem
+When you open a file using the Poem template,
 ### Recipe Collection
+When you open a file using the Recipe Collection template,
