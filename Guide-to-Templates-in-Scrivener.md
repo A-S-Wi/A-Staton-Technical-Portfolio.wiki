@@ -2,6 +2,7 @@
 When you try to open a new Scrivener file, you'll see a popup window that will offer various options for templates that you can use to get a head start on the type of project you want to create.
 # Getting Started
 The getting started option allows you to view various use tutorials to help you get started in using the Scrivener interface with the following tutorial options.
+![Screenshot of Scrivener "Getting Started" tutorial options](https://github.com/A-S-Wi/A-Staton-Technical-Portfolio/blob/main/blankscriptwriting.png)
 ## Interactive Tutorial
 ## Scrivener User Manual
 ## Video Tutorials
