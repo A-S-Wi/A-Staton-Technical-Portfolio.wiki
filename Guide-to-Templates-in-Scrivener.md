@@ -22,4 +22,15 @@ For the experience Scrievener user who knows what they want, this Blank template
 ### Paper (MLA)
 ### Research Proposal
 ### Undergraduate Humanities Essay
-Scriptwriting
+## Scriptwriting
+### BBC Radio Scene Style
+### BBC Taped Drama
+### Comic Script
+### Documentary Script
+### Screenplay
+### Stage Play (UK)
+### Stage Play (US)
+## Miscellaneous
+### Persuasive Lecture
+### Poem
+### Recipe Collection
