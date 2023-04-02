@@ -11,8 +11,10 @@ The first section of the tutorial, the basics cover:
 The main interface including the Binder, Editor, and Inspector with further details on the various components of the Inspector **(Create a link explaining further)**
 This will give you  thorough overview of 
 #### Going Further
+The Going Further Section will go you a more comprehensive overview on Scrivener's writing, editing, and organizational tools.
+This section will also teach you about creating your own templates,sync options, and importing and exporting.
 #### Tips
- 
+ The Tips section will offer some more insight on options that will help you tailor your Scrivener experience to you.
 ## Scrivener User Manual
 ## Video Tutorials
 Clicking on video tutorials will send you to Scrivener's Youtube channel where you can find visually engaging tutorials where things are explain visually.
