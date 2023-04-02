@@ -7,6 +7,9 @@ The Interactive Tutorial will create a new file that you will be directed to edi
 When the file opens, you'll be presented with an introductory text.
 ![Screenshot of what users see when starting an Interactive Tutorial on Scrivener](https://github.com/A-S-Wi/A-Staton-Technical-Portfolio/blob/main/gettingstartedopeningwindpw.png)
 #### The Basics
+The first section of the tutorial, the basics cover:
+The main interface including the Binder, Editor, and Inspector with further details on the various components of the Inspector **(Create a link explaining further)**
+This will give you  thorough overview of 
 #### Going Further
 #### Tips
  
