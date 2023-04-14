@@ -70,7 +70,7 @@ When you open a file using the Persuasive Lecture template,
 ### Poem
 When you open a file using the Poem template,
 ### Recipe Collection
-When you open a file using the Recipe Collection template, you will see an introductory page and then a long side bar separating recipes into various categories, which can of course be edited.
+When you open a file using the Recipe Collection template, you will see an introductory page and then a long side bar separating recipes into various categories, which can of course be edited. Many categories come with a synopsis defining their intended purpose and some example recipes to help with setting a format. Some omit these things as they are considered self-explanatory.
 The main categories are:
 * Breakfast dishes
 * Appetizers
@@ -82,3 +82,4 @@ The main categories are:
 * Breads
 * Desserts
 * Beverages
+This template also recommends you use a rating system using Rating Stamps to rate recipes from untried, to worst, to best, to better organize.
