@@ -84,8 +84,10 @@ The main categories are:
 * Beverages
 
 These categories are further broken down as seen in figure XX
+
 ![Image of category scroll bar](https://github.com/A-S-Wi/A-Staton-Technical-Portfolio/blob/main/categorybreakdwon.png)
 
 This template also recommends you use a rating system using Rating Stamps to rate recipes from untried, to worst, to best, to better organize. It also suggests using time labels to quickly view recipes by the amount of time it takes to cook each item
 Here is one of the sample recipes for reference
+
 ![Image of sample recipe on scrivener ](https://github.com/A-S-Wi/A-Staton-Technical-Portfolio/blob/main/samplerecipe.png)
