@@ -82,4 +82,7 @@ The main categories are:
 * Breads
 * Desserts
 * Beverages
-This template also recommends you use a rating system using Rating Stamps to rate recipes from untried, to worst, to best, to better organize.
+These categories are further broken down as seen in figure XX
+
+This template also recommends you use a rating system using Rating Stamps to rate recipes from untried, to worst, to best, to better organize. It also suggests using time labels to quickly view recipes by the amount of time it takes to cook each item
+Here is one of the sample recipes for reference
